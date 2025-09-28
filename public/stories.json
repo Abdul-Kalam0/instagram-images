@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "username": "user1",
+    "thumbnail": "https://picsum.photos/id/1/60/60",
+    "full": "https://picsum.photos/id/1/1080/1920"
+  },
+  {
+    "id": 2,
+    "username": "user2",
+    "thumbnail": "https://picsum.photos/id/2/60/60",
+    "full": "https://picsum.photos/id/2/1080/1920"
+  },
+  {
+    "id": 3,
+    "username": "user3",
+    "thumbnail": "https://picsum.photos/id/3/60/60",
+    "full": "https://picsum.photos/id/3/1080/1920"
+  },
+  {
+    "id": 4,
+    "username": "traveler",
+    "thumbnail": "https://picsum.photos/id/10/60/60",
+    "full": "https://picsum.photos/id/10/1080/1920"
+  },
+  {
+    "id": 5,
+    "username": "nature_lover",
+    "thumbnail": "https://picsum.photos/id/15/60/60",
+    "full": "https://picsum.photos/id/15/1080/1920"
+  },
+  {
+    "id": 6,
+    "username": "photographer",
+    "thumbnail": "https://picsum.photos/id/20/60/60",
+    "full": "https://picsum.photos/id/20/1080/1920"
+  },
+  {
+    "id": 7,
+    "username": "adventurer",
+    "thumbnail": "https://picsum.photos/id/25/60/60",
+    "full": "https://picsum.photos/id/25/1080/1920"
+  },
+  {
+    "id": 8,
+    "username": "wanderlust",
+    "thumbnail": "https://picsum.photos/id/30/60/60",
+    "full": "https://picsum.photos/id/30/1080/1920"
+  },
+  {
+    "id": 9,
+    "username": "explorer",
+    "thumbnail": "https://picsum.photos/id/35/60/60",
+    "full": "https://picsum.photos/id/35/1080/1920"
+  },
+  {
+    "id": 10,
+    "username": "artist",
+    "thumbnail": "https://picsum.photos/id/40/60/60",
+    "full": "https://picsum.photos/id/40/1080/1920"
+  }
+]

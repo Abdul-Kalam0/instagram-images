@@ -1,0 +1,117 @@
+/* Mobile-only app */
+.stories-app {
+  max-width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #000; /* Dark theme like Instagram */
+}
+
+/* Hide on desktop */
+@media (min-width: 768px) {
+  .stories-app {
+    display: none;
+  }
+}
+
+/* Story list: Horizontal scroll */
+.story-list {
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 10px 0;
+  scrollbar-width: none; /* Hide scrollbar on Firefox */
+  -ms-overflow-style: none; /* Hide on IE/Edge */
+}
+
+.story-list::-webkit-scrollbar {
+  display: none; /* Hide on Chrome/Safari */
+}
+
+.story-thumbnail {
+  width: 80px;
+  height: 112px; /* 9:16 aspect ratio for stories */
+  border-radius: 12px;
+  margin: 0 5px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.story-thumbnail:hover,
+.story-thumbnail.active {
+  transform: scale(1.05);
+  border: 3px solid #f09433; /* Instagram orange highlight */
+}
+
+/* Story Viewer: Full screen */
+.story-viewer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.story-image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: cover;
+  border-radius: 0; /* Full bleed */
+  transition: opacity 0.3s ease; /* Smooth fade for story changes */
+}
+
+.story-image.fade-out {
+  opacity: 0;
+}
+
+/* Navigation zones: Left/right halves for tap navigation */
+.nav-zone {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 50%;
+  z-index: 10;
+  cursor: pointer;
+}
+
+.nav-left {
+  left: 0;
+}
+
+.nav-right {
+  right: 0;
+}
+
+/* Progress bar (optional, simulates story timer) */
+.progress-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background-color: #f09433;
+  transition: width 0.3s ease;
+}
+
+/* Loading spinner (Bootstrap-based) */
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #000;
+}
+
+/* Vite default styles (keep if needed, but minimal) */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
